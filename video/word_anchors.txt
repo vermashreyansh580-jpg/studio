@@ -1,0 +1,138 @@
+a: 19.42s, 48.54s
+an: 36.90s
+and: 4.34s, 10.43s, 13.32s, 26.12s, 39.27s, 43.23s, 43.93s, 46.22s, 49.17s, 52.38s
+are: 12.08s, 50.73s
+asked: 49.26s
+at: 28.39s, 35.25s
+ate: 3.41s
+baker: 6.19s
+be: 59.76s, 61.40s
+before: 54.15s
+best: 18.50s
+blink: 54.57s
+bob: 6.40s
+boom: 4.42s, 41.59s
+bread: 8.12s
+broke: 44.02s
+built: 40.16s
+bump: 5.18s
+burnt: 7.92s
+cafe: 25.46s, 35.38s
+ceiling: 5.51s
+clouds: 58.98s
+comments: 60.20s
+could: 54.42s
+crowd: 29.77s, 45.21s
+didn't: 36.61s
+dog: 3.07s
+doorways: 11.71s
+down: 39.01s
+every: 0.90s
+everyone: 21.40s
+except: 14.90s
+faced: 29.31s
+feet: 7.15s, 9.69s, 12.42s, 16.56s, 43.45s, 56.84s, 57.68s
+fifty: 57.50s
+first: 30.47s
+five: 16.31s
+foot: 1.95s
+for: 20.20s
+friend: 18.70s
+friends: 51.31s, 53.39s
+glared: 38.73s
+golden: 22.83s, 47.23s
+green: 19.47s
+greg: 8.90s, 24.74s, 38.42s
+grew: 6.71s
+ground: 55.96s
+grow: 1.52s, 36.73s
+guy: 17.61s
+hall: 28.65s
+handed: 46.36s
+happened: 32.79s
+he: 42.19s
+high: 12.62s
+homework: 3.57s
+honest: 59.85s
+honestly: 40.74s
+how: 61.02s
+hundred: 43.03s
+i: 31.67s, 34.12s, 36.56s, 40.10s, 52.03s, 54.36s
+i'm: 15.64s
+in: 0.07s, 10.86s, 17.76s, 60.12s
+inch: 36.96s
+into: 25.30s
+is: 9.28s
+it: 32.22s
+just: 51.16s, 53.26s
+lamp: 44.60s
+left: 55.72s
+leo: 15.76s, 50.05s
+lie: 1.09s
+lies: 20.65s
+makes: 1.28s
+mayor: 8.71s, 24.50s, 38.27s
+me: 15.15s, 35.12s
+mia: 18.87s, 26.88s, 29.12s, 46.69s
+my: 18.41s, 55.12s
+never: 31.69s
+ninety: 9.38s
+nobody: 13.48s
+nothing: 32.62s
+now: 61.70s
+one: 1.75s, 42.92s
+over: 7.73s
+park: 10.96s
+past: 58.65s
+people: 14.23s
+pin: 19.79s
+ran: 48.88s
+reporter: 48.57s
+right: 61.55s
+roared: 39.37s
+said: 21.79s, 31.04s, 52.43s
+say: 2.88s
+second: 33.43s
+she: 22.29s, 30.88s, 34.81s
+shortest: 17.27s
+shot: 42.24s
+shouted: 26.21s
+sleeps: 10.51s
+smiled: 52.08s
+sneakers: 55.27s
+so: 11.59s
+stole: 27.16s
+straight: 42.44s, 58.32s
+tall: 9.90s, 14.04s, 16.74s, 61.08s
+taller: 2.15s
+ten: 56.67s
+the: 5.43s, 10.90s, 17.21s, 22.73s, 25.39s, 27.45s, 29.55s, 35.32s, 44.28s, 45.16s, 47.15s, 55.91s, 58.93s, 60.15s
+then: 48.47s
+third: 37.64s
+thirty: 12.13s
+this: 0.13s, 40.35s
+to: 42.86s
+tonight: 23.69s
+touched: 31.95s
+town: 0.26s, 17.82s, 28.47s, 40.47s, 44.35s
+trophy: 23.38s, 27.52s, 47.73s
+trusts: 13.74s
+truth: 23.10s, 47.48s
+twenty: 43.26s
+two: 6.90s, 50.99s
+until: 24.30s
+up: 42.74s, 49.04s
+walked: 25.00s
+was: 22.42s, 34.92s
+wears: 19.29s
+went: 45.50s
+whole: 29.60s
+wild: 45.67s
+winning: 22.56s
+with: 35.03s
+would: 61.25s
+yelled: 34.13s
+yep: 53.07s
+you: 1.47s, 5.08s, 50.84s, 61.34s
+your: 2.99s, 3.49s
+zero: 20.38s

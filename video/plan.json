@@ -1,0 +1,1763 @@
+{
+  "title": "In This Town, Every Lie Makes You Grow Taller",
+  "totalDuration": 62.831,
+  "cast": [
+    {
+      "id": "leo",
+      "variant": "m",
+      "seed": 1.1,
+      "skin": 15977377,
+      "shirt": 14427686,
+      "pants": 1976635,
+      "shoe": 16777215,
+      "hoodie": true,
+      "cap": 16436245,
+      "hairColor": 4927001,
+      "defaultFace": "m_smile"
+    },
+    {
+      "id": "mia",
+      "variant": "f",
+      "seed": 2.3,
+      "skin": 16109739,
+      "shirt": 8266446,
+      "pants": 2450411,
+      "shoe": 16317180,
+      "hoodie": true,
+      "pin": true,
+      "hair": "ponytail",
+      "hairColor": 6042653,
+      "defaultFace": "f_happy"
+    },
+    {
+      "id": "mayor",
+      "variant": "m",
+      "seed": 3.7,
+      "skin": 15120526,
+      "shirt": 1976635,
+      "pants": 988970,
+      "shoe": 1118481,
+      "sash": 14427686,
+      "tie": 15680580,
+      "hat": "tophat",
+      "prop": "watch",
+      "hairColor": 10265519,
+      "defaultFace": "m_smug"
+    },
+    {
+      "id": "baker",
+      "variant": "m",
+      "seed": 4.9,
+      "skin": 14131058,
+      "shirt": 16116704,
+      "pants": 4472892,
+      "apron": 9584654,
+      "hat": "chef",
+      "prop": "bread",
+      "hairColor": 6042653,
+      "defaultFace": "m_worried"
+    },
+    {
+      "id": "reporter",
+      "variant": "m",
+      "seed": 6.1,
+      "skin": 9263675,
+      "shirt": 1013358,
+      "pants": 2042167,
+      "tie": 16436245,
+      "hat": "press",
+      "prop": "mic",
+      "hairColor": 1841431,
+      "defaultFace": "m_surprised"
+    },
+    {
+      "id": "kid",
+      "variant": "m",
+      "seed": 7.4,
+      "skin": 15843988,
+      "shirt": 15357964,
+      "pants": 1920728,
+      "hair": "spiky",
+      "hairColor": 4138004,
+      "defaultFace": "m_smug"
+    }
+  ],
+  "extras": [
+    {
+      "id": "st_w1",
+      "place": "main_street",
+      "variant": "m",
+      "skin": 13010523,
+      "shirt": 4674921,
+      "pants": 2042167,
+      "hair": "short",
+      "hairColor": 2759442,
+      "walkPath": [
+        -34,
+        11.5,
+        34,
+        11.5
+      ],
+      "speed": 3.5
+    },
+    {
+      "id": "st_w2",
+      "place": "main_street",
+      "variant": "f",
+      "skin": 16043944,
+      "shirt": 12458077,
+      "pants": 3359061,
+      "hair": "ponytail",
+      "hairColor": 7028514,
+      "walkPath": [
+        30,
+        -17.8,
+        -30,
+        -17.8
+      ],
+      "speed": 3.0
+    },
+    {
+      "id": "st_w3",
+      "place": "main_street",
+      "variant": "m",
+      "skin": 9263675,
+      "shirt": 4153874,
+      "pants": 2565930,
+      "hair": "short",
+      "hairColor": 1579035,
+      "walkPath": [
+        -30,
+        -18.5,
+        30,
+        -18.5
+      ],
+      "speed": 2.7
+    },
+    {
+      "id": "st_b1",
+      "place": "main_street",
+      "variant": "f",
+      "skin": 15977377,
+      "shirt": 165063,
+      "pants": 3359061,
+      "hair": "ponytail",
+      "hairColor": 9584654,
+      "pos": [
+        -23.5,
+        0,
+        -16.2
+      ],
+      "yaw": 0.65,
+      "pose": "idle",
+      "face": "surprised"
+    },
+    {
+      "id": "st_b2",
+      "place": "main_street",
+      "variant": "m",
+      "skin": 14131058,
+      "shirt": 6583435,
+      "pants": 1976635,
+      "hair": "short",
+      "hairColor": 3876377,
+      "pos": [
+        18.5,
+        0,
+        -16.2
+      ],
+      "yaw": -0.65,
+      "pose": "idle",
+      "face": "neutral"
+    },
+    {
+      "id": "cf_barista",
+      "place": "cafe",
+      "variant": "m",
+      "skin": 15843988,
+      "shirt": 1409085,
+      "pants": 2042167,
+      "apron": 2565930,
+      "hair": "short",
+      "hairColor": 4927001,
+      "pos": [
+        120,
+        0,
+        -9.8
+      ],
+      "yaw": 0.0,
+      "pose": "brew",
+      "face": "smile"
+    },
+    {
+      "id": "cf_c1",
+      "place": "cafe",
+      "variant": "f",
+      "skin": 9263675,
+      "shirt": 10576391,
+      "pants": 2042167,
+      "hair": "ponytail",
+      "hairColor": 1579035,
+      "pos": [
+        110.5,
+        0,
+        5.0
+      ],
+      "yaw": 3.14,
+      "pose": "sip",
+      "face": "neutral"
+    },
+    {
+      "id": "cf_c2",
+      "place": "cafe",
+      "variant": "m",
+      "skin": 16109739,
+      "shirt": 3359061,
+      "pants": 1976635,
+      "hair": "short",
+      "hairColor": 7421714,
+      "pos": [
+        129.5,
+        0,
+        5.0
+      ],
+      "yaw": 3.14,
+      "pose": "sip",
+      "face": "bored"
+    },
+    {
+      "id": "pl_1",
+      "place": "town_hall",
+      "variant": "f",
+      "skin": 15977377,
+      "shirt": 223649,
+      "pants": 3359061,
+      "hair": "ponytail",
+      "hairColor": 6042653,
+      "pos": [
+        -134,
+        0,
+        4.0
+      ],
+      "yaw": 2.45,
+      "pose": "idle",
+      "face": "neutral"
+    },
+    {
+      "id": "pl_2",
+      "place": "town_hall",
+      "variant": "m",
+      "skin": 13010523,
+      "shirt": 5078031,
+      "pants": 2042167,
+      "hair": "short",
+      "hairColor": 2039583,
+      "pos": [
+        -129,
+        0,
+        7.5
+      ],
+      "yaw": 2.65,
+      "pose": "idle",
+      "face": "smile"
+    },
+    {
+      "id": "pl_3",
+      "place": "town_hall",
+      "variant": "f",
+      "skin": 9263675,
+      "shirt": 10424889,
+      "pants": 1976635,
+      "hair": "ponytail",
+      "hairColor": 1579035,
+      "pos": [
+        -111,
+        0,
+        7.5
+      ],
+      "yaw": -2.65,
+      "pose": "idle",
+      "face": "neutral"
+    },
+    {
+      "id": "pl_4",
+      "place": "town_hall",
+      "variant": "m",
+      "skin": 16109739,
+      "shirt": 4674921,
+      "pants": 1120295,
+      "hair": "short",
+      "hairColor": 8138002,
+      "pos": [
+        -106,
+        0,
+        4.0
+      ],
+      "yaw": -2.45,
+      "pose": "idle",
+      "face": "smile"
+    },
+    {
+      "id": "pl_5",
+      "place": "town_hall",
+      "variant": "m",
+      "skin": 14131058,
+      "shirt": 7153881,
+      "pants": 1976635,
+      "hair": "spiky",
+      "hairColor": 4138004,
+      "pos": [
+        -137,
+        0,
+        -2.0
+      ],
+      "yaw": 2.05,
+      "pose": "idle",
+      "face": "neutral"
+    },
+    {
+      "id": "pl_6",
+      "place": "town_hall",
+      "variant": "f",
+      "skin": 15977377,
+      "shirt": 1013358,
+      "pants": 3359061,
+      "hair": "ponytail",
+      "hairColor": 4927001,
+      "pos": [
+        -103,
+        0,
+        -2.0
+      ],
+      "yaw": -2.05,
+      "pose": "idle",
+      "face": "neutral"
+    }
+  ],
+  "tracks": {
+    "leo": {
+      "defaultPlace": "main_street",
+      "place": [
+        {
+          "t": 0.0,
+          "v": "main_street"
+        },
+        {
+          "t": 24.1481,
+          "v": "cafe"
+        },
+        {
+          "t": 28.3038,
+          "v": "town_hall"
+        }
+      ],
+      "pos": [
+        {
+          "t": 0.0,
+          "v": [
+            -2.0,
+            0,
+            -12.8
+          ]
+        },
+        {
+          "t": 18.6154,
+          "v": [
+            -1.8,
+            0,
+            -12.8
+          ]
+        },
+        {
+          "t": 24.1481,
+          "v": [
+            117.5,
+            0,
+            -1.5
+          ],
+          "ease": "step"
+        },
+        {
+          "t": 28.3038,
+          "v": [
+            -124.5,
+            1.48,
+            -6.5
+          ],
+          "ease": "step"
+        },
+        {
+          "t": 33.2827,
+          "v": [
+            -124.5,
+            1.48,
+            -6.5
+          ]
+        },
+        {
+          "t": 48.3173,
+          "v": [
+            -123.0,
+            1.48,
+            -6.0
+          ]
+        },
+        {
+          "t": 54.4673,
+          "v": [
+            -123.0,
+            1.48,
+            -6.0
+          ]
+        },
+        {
+          "t": 55.7212,
+          "v": [
+            -123.0,
+            2.0,
+            -6.0
+          ]
+        },
+        {
+          "t": 56.6731,
+          "v": [
+            -123.0,
+            5.5,
+            -6.0
+          ]
+        },
+        {
+          "t": 57.5,
+          "v": [
+            -123.0,
+            14.0,
+            -6.0
+          ]
+        },
+        {
+          "t": 58.8308,
+          "v": [
+            -123.0,
+            25.0,
+            -6.0
+          ]
+        },
+        {
+          "t": 62.831,
+          "v": [
+            -123.0,
+            31.0,
+            -6.0
+          ]
+        }
+      ],
+      "yaw": [
+        {
+          "t": 0.0,
+          "v": 0.22
+        },
+        {
+          "t": 14.7538,
+          "v": 0.05
+        },
+        {
+          "t": 18.6154,
+          "v": 0.45
+        },
+        {
+          "t": 24.1481,
+          "v": 0.4,
+          "ease": "step"
+        },
+        {
+          "t": 28.3038,
+          "v": 0.42,
+          "ease": "step"
+        },
+        {
+          "t": 48.3173,
+          "v": 0.65
+        },
+        {
+          "t": 52.9473,
+          "v": 0.12
+        }
+      ],
+      "scale": [
+        {
+          "t": 0.0,
+          "v": 1.0
+        },
+        {
+          "t": 54.4673,
+          "v": 1.0
+        },
+        {
+          "t": 56.6731,
+          "v": 1.55,
+          "ease": "back"
+        },
+        {
+          "t": 57.5,
+          "v": 2.45,
+          "ease": "back"
+        },
+        {
+          "t": 58.8308,
+          "v": 3.4,
+          "ease": "back"
+        }
+      ],
+      "pose": [
+        {
+          "t": 0.0,
+          "v": "idle"
+        },
+        {
+          "t": 14.7538,
+          "v": "wave"
+        },
+        {
+          "t": 18.6154,
+          "v": "point"
+        },
+        {
+          "t": 24.1481,
+          "v": "shock"
+        },
+        {
+          "t": 28.3038,
+          "v": "idle"
+        },
+        {
+          "t": 33.2827,
+          "v": "point"
+        },
+        {
+          "t": 41.5365,
+          "v": "shock"
+        },
+        {
+          "t": 45.4231,
+          "v": "cheer"
+        },
+        {
+          "t": 48.3173,
+          "v": "idle"
+        },
+        {
+          "t": 52.9473,
+          "v": "shrug"
+        },
+        {
+          "t": 55.7212,
+          "v": "rocket_up"
+        }
+      ],
+      "face": [
+        {
+          "t": 0.0,
+          "v": "smile"
+        },
+        {
+          "t": 14.7538,
+          "v": "smug"
+        },
+        {
+          "t": 24.1481,
+          "v": "shocked"
+        },
+        {
+          "t": 28.3038,
+          "v": "worried"
+        },
+        {
+          "t": 33.2827,
+          "v": "angry"
+        },
+        {
+          "t": 41.5365,
+          "v": "shocked"
+        },
+        {
+          "t": 45.4231,
+          "v": "grin"
+        },
+        {
+          "t": 48.3173,
+          "v": "blush"
+        },
+        {
+          "t": 52.9473,
+          "v": "smug"
+        },
+        {
+          "t": 55.7212,
+          "v": "surprised"
+        },
+        {
+          "t": 58.8308,
+          "v": "shocked"
+        }
+      ],
+      "talk": [
+        {
+          "t": 0.0,
+          "v": false
+        },
+        {
+          "t": 33.7327,
+          "v": true
+        },
+        {
+          "t": 36.8615,
+          "v": false
+        },
+        {
+          "t": 52.9473,
+          "v": true
+        },
+        {
+          "t": 54.3673,
+          "v": false
+        }
+      ]
+    },
+    "mia": {
+      "defaultPlace": "main_street",
+      "place": [
+        {
+          "t": 0.0,
+          "v": "main_street"
+        },
+        {
+          "t": 24.1481,
+          "v": "cafe"
+        },
+        {
+          "t": 28.3038,
+          "v": "town_hall"
+        }
+      ],
+      "pos": [
+        {
+          "t": 0.0,
+          "v": [
+            1.8,
+            0,
+            -13.0
+          ]
+        },
+        {
+          "t": 24.1481,
+          "v": [
+            122.0,
+            0,
+            -1.6
+          ],
+          "ease": "step"
+        },
+        {
+          "t": 28.3038,
+          "v": [
+            -119.5,
+            1.48,
+            -6.4
+          ],
+          "ease": "step"
+        },
+        {
+          "t": 47.2308,
+          "v": [
+            -119.5,
+            1.48,
+            -6.4
+          ]
+        }
+      ],
+      "yaw": [
+        {
+          "t": 0.0,
+          "v": -0.32
+        },
+        {
+          "t": 24.1481,
+          "v": -0.25,
+          "ease": "step"
+        },
+        {
+          "t": 28.3038,
+          "v": -0.15,
+          "ease": "step"
+        },
+        {
+          "t": 48.3173,
+          "v": -0.35
+        }
+      ],
+      "scale": [
+        {
+          "t": 0.0,
+          "v": 1.0
+        }
+      ],
+      "pose": [
+        {
+          "t": 0.0,
+          "v": "idle"
+        },
+        {
+          "t": 18.6154,
+          "v": "wave"
+        },
+        {
+          "t": 24.1481,
+          "v": "shock"
+        },
+        {
+          "t": 28.3038,
+          "v": "idle"
+        },
+        {
+          "t": 30.3212,
+          "v": "shrug"
+        },
+        {
+          "t": 41.5365,
+          "v": "shock"
+        },
+        {
+          "t": 47.2308,
+          "v": "hold_trophy"
+        },
+        {
+          "t": 54.4673,
+          "v": "shock"
+        }
+      ],
+      "face": [
+        {
+          "t": 0.0,
+          "v": "happy"
+        },
+        {
+          "t": 24.1481,
+          "v": "scared"
+        },
+        {
+          "t": 28.3038,
+          "v": "worried"
+        },
+        {
+          "t": 30.3212,
+          "v": "neutral"
+        },
+        {
+          "t": 41.5365,
+          "v": "surprised"
+        },
+        {
+          "t": 47.2308,
+          "v": "laugh"
+        },
+        {
+          "t": 48.3173,
+          "v": "blush"
+        },
+        {
+          "t": 54.4673,
+          "v": "shocked"
+        }
+      ],
+      "talk": [
+        {
+          "t": 0.0,
+          "v": false
+        },
+        {
+          "t": 30.8712,
+          "v": true
+        },
+        {
+          "t": 32.525,
+          "v": false
+        }
+      ]
+    },
+    "mayor": {
+      "defaultPlace": "main_street",
+      "place": [
+        {
+          "t": 0.0,
+          "v": "main_street"
+        },
+        {
+          "t": 24.1481,
+          "v": "cafe"
+        },
+        {
+          "t": 28.3038,
+          "v": "town_hall"
+        }
+      ],
+      "pos": [
+        {
+          "t": 0.0,
+          "v": [
+            11.0,
+            0,
+            -15.8
+          ]
+        },
+        {
+          "t": 24.1481,
+          "v": [
+            126.5,
+            0,
+            -3.5
+          ],
+          "ease": "step"
+        },
+        {
+          "t": 28.3038,
+          "v": [
+            -112.5,
+            1.48,
+            -8.5
+          ],
+          "ease": "step"
+        }
+      ],
+      "yaw": [
+        {
+          "t": 0.0,
+          "v": -0.35
+        },
+        {
+          "t": 24.1481,
+          "v": -0.85,
+          "ease": "step"
+        },
+        {
+          "t": 28.3038,
+          "v": -0.58,
+          "ease": "step"
+        }
+      ],
+      "scale": [
+        {
+          "t": 0.0,
+          "v": 2.95
+        },
+        {
+          "t": 10.5096,
+          "v": 2.95
+        },
+        {
+          "t": 24.1481,
+          "v": 1.75,
+          "ease": "step"
+        },
+        {
+          "t": 28.3038,
+          "v": 2.65,
+          "ease": "step"
+        },
+        {
+          "t": 41.5365,
+          "v": 2.65
+        },
+        {
+          "t": 43.0288,
+          "v": 4.85,
+          "ease": "back"
+        },
+        {
+          "t": 62.831,
+          "v": 4.85
+        }
+      ],
+      "pose": [
+        {
+          "t": 0.0,
+          "v": "cross"
+        },
+        {
+          "t": 10.5096,
+          "v": "sleep"
+        },
+        {
+          "t": 11.4615,
+          "v": "cross"
+        },
+        {
+          "t": 24.1481,
+          "v": "angry_point"
+        },
+        {
+          "t": 28.3038,
+          "v": "cross"
+        },
+        {
+          "t": 37.4942,
+          "v": "angry_point"
+        },
+        {
+          "t": 41.5365,
+          "v": "shock"
+        }
+      ],
+      "face": [
+        {
+          "t": 0.0,
+          "v": "smug"
+        },
+        {
+          "t": 10.5096,
+          "v": "blink"
+        },
+        {
+          "t": 24.1481,
+          "v": "angry"
+        },
+        {
+          "t": 28.3038,
+          "v": "evil"
+        },
+        {
+          "t": 37.4942,
+          "v": "angry"
+        },
+        {
+          "t": 41.5365,
+          "v": "shocked"
+        }
+      ],
+      "talk": [
+        {
+          "t": 0.0,
+          "v": false
+        },
+        {
+          "t": 26.8635,
+          "v": true
+        },
+        {
+          "t": 28.203799999999998,
+          "v": false
+        },
+        {
+          "t": 38.6942,
+          "v": true
+        },
+        {
+          "t": 41.436499999999995,
+          "v": false
+        }
+      ]
+    },
+    "baker": {
+      "defaultPlace": "main_street",
+      "place": [
+        {
+          "t": 0.0,
+          "v": "main_street"
+        }
+      ],
+      "pos": [
+        {
+          "t": 0.0,
+          "v": [
+            -17.5,
+            0,
+            -14.8
+          ]
+        }
+      ],
+      "yaw": [
+        {
+          "t": 0.0,
+          "v": 0.42
+        }
+      ],
+      "scale": [
+        {
+          "t": 0.0,
+          "v": 1.0
+        },
+        {
+          "t": 6.0423,
+          "v": 1.0
+        },
+        {
+          "t": 7.4038,
+          "v": 1.95,
+          "ease": "back"
+        }
+      ],
+      "pose": [
+        {
+          "t": 0.0,
+          "v": "idle"
+        },
+        {
+          "t": 6.9038,
+          "v": "shock"
+        }
+      ],
+      "face": [
+        {
+          "t": 0.0,
+          "v": "worried"
+        },
+        {
+          "t": 6.9038,
+          "v": "scared"
+        }
+      ]
+    },
+    "reporter": {
+      "defaultPlace": "town_hall",
+      "place": [
+        {
+          "t": 0.0,
+          "v": "town_hall"
+        }
+      ],
+      "pos": [
+        {
+          "t": 0.0,
+          "v": [
+            -130.0,
+            1.48,
+            -6.5
+          ]
+        },
+        {
+          "t": 48.3173,
+          "v": [
+            -128.0,
+            1.48,
+            -5.6
+          ]
+        },
+        {
+          "t": 49.517300000000006,
+          "v": [
+            -126.2,
+            1.48,
+            -5.6
+          ]
+        }
+      ],
+      "yaw": [
+        {
+          "t": 0.0,
+          "v": 1.15
+        }
+      ],
+      "scale": [
+        {
+          "t": 0.0,
+          "v": 1.0
+        }
+      ],
+      "pose": [
+        {
+          "t": 0.0,
+          "v": "idle"
+        },
+        {
+          "t": 48.3173,
+          "v": "walk"
+        },
+        {
+          "t": 49.517300000000006,
+          "v": "mic"
+        }
+      ],
+      "face": [
+        {
+          "t": 0.0,
+          "v": "smile"
+        },
+        {
+          "t": 49.517300000000006,
+          "v": "surprised"
+        },
+        {
+          "t": 54.4673,
+          "v": "shocked"
+        }
+      ],
+      "talk": [
+        {
+          "t": 0.0,
+          "v": false
+        },
+        {
+          "t": 49.6173,
+          "v": true
+        },
+        {
+          "t": 52.7973,
+          "v": false
+        }
+      ]
+    },
+    "kid": {
+      "defaultPlace": "cafe",
+      "place": [
+        {
+          "t": 0.0,
+          "v": "cafe"
+        },
+        {
+          "t": 24.1481,
+          "v": "offscreen"
+        }
+      ],
+      "pos": [
+        {
+          "t": 0.0,
+          "v": [
+            117.5,
+            0,
+            -2.5
+          ]
+        }
+      ],
+      "yaw": [
+        {
+          "t": 0.0,
+          "v": 0.12
+        }
+      ],
+      "scale": [
+        {
+          "t": 0.0,
+          "v": 1.0
+        },
+        {
+          "t": 2.8173,
+          "v": 1.0
+        },
+        {
+          "t": 4.5731,
+          "v": 2.28,
+          "ease": "back"
+        }
+      ],
+      "pose": [
+        {
+          "t": 0.0,
+          "v": "shrug"
+        },
+        {
+          "t": 4.4231,
+          "v": "shock"
+        }
+      ],
+      "face": [
+        {
+          "t": 0.0,
+          "v": "smug"
+        },
+        {
+          "t": 4.4231,
+          "v": "shocked"
+        }
+      ]
+    }
+  },
+  "shots": [
+    {
+      "id": "sh01_hook",
+      "why": "Hook: hero Leo and Mia clearly centered beside LIE METER and giant Mayor Greg from frame 0",
+      "place": "main_street",
+      "from": 0.0,
+      "to": 2.8173,
+      "fromPos": [
+        0.2,
+        6.2,
+        2.5
+      ],
+      "toPos": [
+        0.8,
+        7.2,
+        4.2
+      ],
+      "fromLook": [
+        0.4,
+        5.2,
+        -13.5
+      ],
+      "toLook": [
+        1.8,
+        6.8,
+        -14.5
+      ],
+      "fromFov": 58,
+      "toFov": 62
+    },
+    {
+      "id": "sh02_dog_bonk",
+      "why": "Visual gag: kid grows straight into the low cafe ceiling on 'boom'",
+      "place": "cafe",
+      "from": 2.8173,
+      "to": 6.0423,
+      "fromPos": [
+        118.2,
+        6.6,
+        14.5
+      ],
+      "toPos": [
+        118.0,
+        7.2,
+        13.0
+      ],
+      "fromLook": [
+        117.6,
+        4.8,
+        -2.5
+      ],
+      "toLook": [
+        117.6,
+        6.4,
+        -2.5
+      ],
+      "fromFov": 62,
+      "toFov": 58
+    },
+    {
+      "id": "sh03_baker",
+      "why": "Concrete small stakes: Baker Bob grows outside his bakery unobstructed",
+      "place": "main_street",
+      "from": 6.0423,
+      "to": 8.5615,
+      "fromPos": [
+        -13.5,
+        7.0,
+        -1.5
+      ],
+      "toPos": [
+        -14.2,
+        7.8,
+        -2.5
+      ],
+      "fromLook": [
+        -17.5,
+        4.8,
+        -14.8
+      ],
+      "toLook": [
+        -17.5,
+        6.5,
+        -14.8
+      ],
+      "fromFov": 58,
+      "toFov": 56
+    },
+    {
+      "id": "sh04_mayor_big",
+      "why": "Huge stakes: clear reveal of giant Mayor Greg beside Leo & Mia and 30 FT building",
+      "place": "main_street",
+      "from": 8.5615,
+      "to": 11.4615,
+      "fromPos": [
+        6.0,
+        9.0,
+        12.0
+      ],
+      "toPos": [
+        8.5,
+        8.2,
+        14.0
+      ],
+      "fromLook": [
+        9.5,
+        11.5,
+        -15.8
+      ],
+      "toLook": [
+        10.0,
+        7.5,
+        -15.8
+      ],
+      "fromFov": 64,
+      "toFov": 62
+    },
+    {
+      "id": "sh05_doorways",
+      "why": "Town rule in daily life: 30 FT doorway, LIE METER ruler, Leo and Mia",
+      "place": "main_street",
+      "from": 11.4615,
+      "to": 14.7538,
+      "fromPos": [
+        -8.0,
+        11.5,
+        11.0
+      ],
+      "toPos": [
+        4.0,
+        10.8,
+        10.5
+      ],
+      "fromLook": [
+        0.5,
+        12.0,
+        -19.5
+      ],
+      "toLook": [
+        1.5,
+        11.0,
+        -19.5
+      ],
+      "fromFov": 66,
+      "toFov": 64
+    },
+    {
+      "id": "sh06_except_leo",
+      "why": "Hero punch-in: Leo big and smug for 'Except me'",
+      "place": "main_street",
+      "from": 14.7538,
+      "to": 18.6154,
+      "fromPos": [
+        -1.8,
+        4.4,
+        -7.0
+      ],
+      "toPos": [
+        -1.9,
+        4.3,
+        -7.8
+      ],
+      "fromLook": [
+        -1.8,
+        4.3,
+        -12.8
+      ],
+      "toLook": [
+        -1.8,
+        4.3,
+        -12.8
+      ],
+      "fromFov": 42,
+      "toFov": 36
+    },
+    {
+      "id": "sh07_mia_intro",
+      "why": "Clear two-shot of Leo and Mia showing her green 0 LIES pin",
+      "place": "main_street",
+      "from": 18.6154,
+      "to": 24.1481,
+      "fromPos": [
+        -0.2,
+        5.8,
+        -2.5
+      ],
+      "toPos": [
+        0.6,
+        5.4,
+        -4.0
+      ],
+      "fromLook": [
+        0.0,
+        3.8,
+        -13.0
+      ],
+      "toLook": [
+        0.8,
+        3.9,
+        -13.0
+      ],
+      "fromFov": 58,
+      "toFov": 52
+    },
+    {
+      "id": "sh08_cafe_accuse",
+      "why": "Inciting problem: Mayor points furiously at Mia and Leo inside the cafe",
+      "place": "cafe",
+      "from": 24.1481,
+      "to": 28.3038,
+      "fromPos": [
+        120.5,
+        7.4,
+        13.8
+      ],
+      "toPos": [
+        121.8,
+        6.6,
+        11.2
+      ],
+      "fromLook": [
+        122.0,
+        4.4,
+        -2.2
+      ],
+      "toLook": [
+        122.8,
+        4.6,
+        -2.5
+      ],
+      "fromFov": 64,
+      "toFov": 58
+    },
+    {
+      "id": "sh09_hall_wide",
+      "why": "New place wide: Town Hall Plaza, crowd horseshoe, trophy pedestal",
+      "place": "town_hall",
+      "from": 28.3038,
+      "to": 30.3212,
+      "fromPos": [
+        -120.0,
+        14.0,
+        22.0
+      ],
+      "toPos": [
+        -120.0,
+        10.5,
+        16.0
+      ],
+      "fromLook": [
+        -120.0,
+        5.5,
+        -7.5
+      ],
+      "toLook": [
+        -120.0,
+        4.8,
+        -7.5
+      ],
+      "fromFov": 64,
+      "toFov": 60
+    },
+    {
+      "id": "sh10_try1_mia",
+      "why": "Escalation 1: Mia calmly defends herself on stage beside trophy pedestal",
+      "place": "town_hall",
+      "from": 30.3212,
+      "to": 33.2827,
+      "fromPos": [
+        -123.5,
+        6.8,
+        6.0
+      ],
+      "toPos": [
+        -121.2,
+        6.2,
+        3.4
+      ],
+      "fromLook": [
+        -119.5,
+        5.0,
+        -6.4
+      ],
+      "toLook": [
+        -119.5,
+        5.1,
+        -6.4
+      ],
+      "fromFov": 56,
+      "toFov": 50
+    },
+    {
+      "id": "sh11_try2_leo",
+      "why": "Escalation 2: Leo defends Mia on stage",
+      "place": "town_hall",
+      "from": 33.2827,
+      "to": 37.4942,
+      "fromPos": [
+        -126.5,
+        7.2,
+        5.2
+      ],
+      "toPos": [
+        -125.0,
+        6.6,
+        2.6
+      ],
+      "fromLook": [
+        -122.5,
+        4.6,
+        -6.4
+      ],
+      "toLook": [
+        -123.5,
+        4.9,
+        -6.4
+      ],
+      "fromFov": 56,
+      "toFov": 52
+    },
+    {
+      "id": "sh12_try3_mayor",
+      "why": "Escalation 3: Giant Mayor points angrily before his massive lie (top hat in frame)",
+      "place": "town_hall",
+      "from": 37.4942,
+      "to": 41.5365,
+      "fromPos": [
+        -121.5,
+        10.5,
+        14.5
+      ],
+      "toPos": [
+        -118.5,
+        11.8,
+        12.5
+      ],
+      "fromLook": [
+        -112.5,
+        12.5,
+        -8.5
+      ],
+      "toLook": [
+        -112.5,
+        13.5,
+        -8.5
+      ],
+      "fromFov": 62,
+      "toFov": 58
+    },
+    {
+      "id": "sh13_mayor_boom",
+      "why": "Payoff gag: pull back fast as Mayor rockets past clock tower and breaks lamp",
+      "place": "town_hall",
+      "from": 41.5365,
+      "to": 45.4231,
+      "fromPos": [
+        -120.0,
+        12.0,
+        18.0
+      ],
+      "toPos": [
+        -119.5,
+        18.0,
+        29.0
+      ],
+      "fromLook": [
+        -112.5,
+        17.5,
+        -8.5
+      ],
+      "toLook": [
+        -112.5,
+        22.0,
+        -8.5
+      ],
+      "fromFov": 64,
+      "toFov": 68
+    },
+    {
+      "id": "sh14_trophy_win",
+      "why": "Celebration: crowd cheers while Mia holds up the Golden Truth Trophy",
+      "place": "town_hall",
+      "from": 45.4231,
+      "to": 48.3173,
+      "fromPos": [
+        -121.0,
+        9.5,
+        14.0
+      ],
+      "toPos": [
+        -120.5,
+        7.6,
+        8.8
+      ],
+      "fromLook": [
+        -120.8,
+        4.8,
+        -6.4
+      ],
+      "toLook": [
+        -120.2,
+        4.6,
+        -6.4
+      ],
+      "fromFov": 62,
+      "toFov": 56
+    },
+    {
+      "id": "sh15_reporter",
+      "why": "Setup twist: reporter leans in with mic toward Leo & Mia",
+      "place": "town_hall",
+      "from": 48.3173,
+      "to": 52.9473,
+      "fromPos": [
+        -123.8,
+        6.8,
+        5.2
+      ],
+      "toPos": [
+        -123.4,
+        6.4,
+        3.0
+      ],
+      "fromLook": [
+        -123.2,
+        4.8,
+        -6.0
+      ],
+      "toLook": [
+        -122.8,
+        4.9,
+        -6.0
+      ],
+      "fromFov": 58,
+      "toFov": 52
+    },
+    {
+      "id": "sh16_yep_twist",
+      "why": "Twist punch-in: Leo's smug face right before launching into sky",
+      "place": "town_hall",
+      "from": 52.9473,
+      "to": 54.4673,
+      "fromPos": [
+        -122.6,
+        5.9,
+        -0.2
+      ],
+      "toPos": [
+        -122.8,
+        5.85,
+        -0.9
+      ],
+      "fromLook": [
+        -123.0,
+        5.75,
+        -6.0
+      ],
+      "toLook": [
+        -123.0,
+        5.8,
+        -6.0
+      ],
+      "fromFov": 42,
+      "toFov": 35
+    },
+    {
+      "id": "sh17_clouds_finale",
+      "why": "Twist payoff: track giant Leo centered as he rockets past fluffy clouds",
+      "place": "town_hall",
+      "from": 54.4673,
+      "to": 62.831,
+      "fromPos": [
+        -121.0,
+        9.5,
+        16.0
+      ],
+      "toPos": [
+        -116.0,
+        38.0,
+        44.0
+      ],
+      "fromLook": [
+        -123.0,
+        8.0,
+        -6.0
+      ],
+      "toLook": [
+        -123.0,
+        41.0,
+        -6.0
+      ],
+      "fromFov": 62,
+      "toFov": 66,
+      "ease": "linear"
+    }
+  ],
+  "stickers": [
+    {
+      "text": "+1 FT!",
+      "from": 1.5192,
+      "to": 2.5192,
+      "x": 770,
+      "y": 420,
+      "color": "#fde047"
+    },
+    {
+      "text": "BONK!",
+      "from": 4.4231,
+      "to": 5.4231,
+      "x": 540,
+      "y": 390,
+      "color": "#ef4444"
+    },
+    {
+      "text": "+2 FT!",
+      "from": 6.9038,
+      "to": 7.9038,
+      "x": 660,
+      "y": 460,
+      "color": "#fb923c"
+    },
+    {
+      "text": "90 FT!",
+      "from": 9.1615,
+      "to": 10.5096,
+      "x": 760,
+      "y": 340,
+      "color": "#facc15"
+    },
+    {
+      "text": "0 LIES",
+      "from": 19.5154,
+      "to": 22.8269,
+      "x": 770,
+      "y": 490,
+      "color": "#22c55e"
+    },
+    {
+      "text": "BOOM!!",
+      "from": 41.5365,
+      "to": 43.428799999999995,
+      "x": 540,
+      "y": 370,
+      "color": "#ef4444"
+    },
+    {
+      "text": "120 FT!!",
+      "from": 43.0288,
+      "to": 44.7192,
+      "x": 740,
+      "y": 340,
+      "color": "#fde047"
+    },
+    {
+      "text": "10 FT!",
+      "from": 56.6731,
+      "to": 57.5,
+      "x": 760,
+      "y": 420,
+      "color": "#fde047"
+    },
+    {
+      "text": "50 FT!",
+      "from": 57.5,
+      "to": 58.8308,
+      "x": 760,
+      "y": 360,
+      "color": "#fb923c"
+    },
+    {
+      "text": "HOW TALL?!",
+      "from": 59.7519,
+      "to": 62.831,
+      "x": 540,
+      "y": 380,
+      "color": "#fde047"
+    }
+  ],
+  "shakes": [
+    4.4231,
+    41.5365,
+    44.0192,
+    56.6731,
+    57.5
+  ],
+  "events": {
+    "lamp_break": 44.0192,
+    "crowd_cheer": 45.4231,
+    "trophy_given": 47.2308
+  }
+}

@@ -43,3 +43,12 @@ next-env.d.ts
 # firebase
 firebase-debug.log
 firestore-debug.log
+
+# 3d render intermediates
+**/node_modules/
+__pycache__/
+video/frames/
+video/audio/*.wav
+video/audio/voice_raw.mp3
+video/qc/q*.jpg
+video/qc/*.log
